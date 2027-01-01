@@ -1,0 +1,11 @@
+# Installed packages, which `npm install` downloads again
+node_modules/
+
+# Made by `npm run build` and the tests
+build/
+coverage/
+
+# Settings for one computer
+.env*.local
+
+.DS_Store
